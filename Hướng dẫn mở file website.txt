@@ -1,0 +1,11 @@
+Cách 1:
+- Bước 1: Mở file PDF tên "Caseory website" trong thư mục lên.
+- Bước 2: Khi file đã mở, nhấn vào logo cửa hàng ở góc trên bên trái của trang đầu tiên để mở website.
+
+Cách 2:
+- Bước 1:Truy cập trang web https://tempi.vn/.
+- Bước 2: Đăng nhập hoặc đăng ký tài khoản nếu chưa có tài khoản.
+- Bước 3: Sau khi đăng nhập thành công, vào tab Website.
+- Bước 4: Bấm nút "Thêm mới website" góc trên bên phải.
+- Bước 5: Chọn "Tải lên tệp .tempiweb".
+- Bước 6: Tải file "caseory.com.tempiweb" trong thư mục lên.
